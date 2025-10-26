@@ -1,0 +1,1 @@
+This is a web scraping project using Crawlee and Playwright. The main logic is in `/src/main.js`. All website-specific selectors and URLs are in `/config/leagues.js`. The goal is to scrape football stats in a modular and scalable way.
