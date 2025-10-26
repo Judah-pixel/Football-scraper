@@ -1,6 +1,8 @@
 import { PlaywrightCrawler, Dataset } from 'crawlee';
 import leagueConfigs from '../config/leagues.js';
 
+console.log('🕷️ J Scrapex - Football Stats Scraper 🏆');
+
 const crawler = new PlaywrightCrawler({
   requestHandler: async ({ page, request }) => {
     const config = request.userData;
